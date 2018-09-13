@@ -34,3 +34,14 @@ Drawer is the trait where something can be render. For now there is only window,
 
 ## Movable
 Movable is the trait that permit to something to move in a transformation way. (Scale, translate etc...)
+
+Let's say that you want your player to move ! (Incredible ...)
+```Rust
+impl Movable for Player {
+    fn translate<T: Scalar ...>(&mut self, offset: Vector<T>) {
+        self.sprite.translate(offset);
+    }
+    ...
+}
+```
+Now your player can move.
