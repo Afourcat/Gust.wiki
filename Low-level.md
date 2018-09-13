@@ -45,3 +45,6 @@ impl Movable for Player {
 }
 ```
 Now your player can move.
+
+# Important
+Thoses examples are bad. If you want to make a game use (Rame)[www.google.com].
